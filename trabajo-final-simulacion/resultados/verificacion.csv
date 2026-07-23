@@ -1,0 +1,7 @@
+﻿Prueba,Resultado,Criterio,Veredicto
+Reproducibilidad (misma semilla 7),263.6765 vs 263.6765,Idénticos,CORRECTO
+Semillas distintas generan trayectorias distintas,semilla 7=263.68 s; semilla 8=71.28 s,Diferentes,CORRECTO
+Capacidad muy alta (50 máquinas) => espera nula,espera = 0.0000 s; cola = 0.0000,≈ 0,CORRECTO
+Llegadas muy espaciadas (×20) => cola casi nula,espera = 0.8837 s; utilización = 0.104,espera < 5 % del servicio medio,CORRECTO
+Coherencia utilización vs tiempo de servicio acumulado,integrada = 0.9061; calculada = 0.9025,"Diferencia < 0,02",CORRECTO
+"Ley de Little L = λ·W (TO-BE, semilla 5)",L integrado = 1.2053; λ·W = 1.2053,Diferencia relativa < 5 %,CORRECTO

@@ -1,0 +1,10 @@
+﻿Aspecto,Observado en campo,Modelo de simulación,Error relativo
+Tiempo medio entre llegadas,21.13 s,20.70 s,2.02 %
+Tiempo medio de recarga,21.45 s,21.27 s,0.84 %
+Usuarios que llegan en 1 hora,170.4,173.8,1.99 %
+Factor de utilización ρ (1 máquina),1.0153 (teórico),0.9415,7.27 %
+Factor de utilización ρ (2 máquinas),0.5077 (teórico),0.4994,1.63 %
+Espera en cola Wq — TO-BE vs M/M/2,7.45 s (teórico),5.70 s,23.46 %
+Longitud de cola Lq — TO-BE vs M/M/2,0.3525 (teórico),0.2693,23.59 %
+Espera Wq — TO-BE vs Allen-Cunneen (G/G/2),4.51 s (aprox.),5.70 s,26.45 %
+Coef. de variación Ca² / Cs² de los datos,Ca² = 1.0830,Cs² = 0.1277,—
